@@ -44,4 +44,4 @@ Schedule from **2 November to 10 December 2026**, built from the PID. It covers 
 
 ## Author
 
-Manuel Salvo – member of the project team, Finance. Part of a student group project at IADT.
+Manuel Salvo – member of the project team, Finance. Part of a student group project at Institute of Art, Design and Technology of Dun Laoghaire.
